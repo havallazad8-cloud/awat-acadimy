@@ -1,0 +1,54 @@
+{
+  "expo": {
+    "name": "ئاوات ئەکادیمی",
+    "slug": "awat-academy",
+    "version": "1.0.127",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "buildNumber": "1",
+      "bundleIdentifier": "com.miaoda.appd14vnxvi7k75"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "predictiveBackGestureEnabled": false,
+      "versionCode": 1,
+      "package": "com.miaoda.appd14vnxvi7k75"
+    },
+    "web": {
+      "bundler": "metro",
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-asset",
+      "expo-sqlite",
+      "expo-font",
+      "expo-system-ui",
+      "expo-image",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "ئەپەکە دەیەوێت بچێتە گەلەریەکەت بۆ هەڵبژاردنی وێنەی وەسڵ.",
+          "cameraPermission": "ئەپەکە دەیەوێت کامێراکەت بەکار بهێنێت بۆ وێنەکێشانی وەسڵ."
+        }
+      ],
+      "expo-image",
+      "@react-native-async-storage/expo-with-async-storage",
+      "expo-sharing",
+      "expo-file-system",
+      "expo-document-picker"
+    ],
+    "router": {
+      "root": "src"
+    },
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
